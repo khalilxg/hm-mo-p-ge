@@ -4,8 +4,8 @@ import "./globals.css"
 import ClientLayout from "./ClientLayout"
 
 export const metadata: Metadata = {
-  title: "Euro Legal GPT – Deutsche Rechtsplattform für Studierende",
-  description: "Über 5000 deutsche Rechtsdokumente und KI-Unterstützung für deine Prüfungsvorbereitung.",
+  title: "مرشد .. أول منصة للمساعد القانوني الذكي  في تونس",
+  description: "مرشد .. أول منصة للمساعد القانوني الذكي  في تونس",
 icons: {
 icon: "/favicon.svg",
 },
